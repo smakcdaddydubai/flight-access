@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* offset anchor jumps so the sticky header doesn't cover section tops */
+    scroll-padding-top: 90px;
+  }
+
+  body {
+    @apply bg-cream font-sans text-charcoal antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: #b8924e;
+    color: #fbf8f1;
+  }
+}
+
+@layer utilities {
+  /* Thin gold scrollbar for a premium feel (supported browsers) */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f6f1e7;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d8c9a8;
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #b8924e;
+  }
+}
